@@ -20,6 +20,7 @@ const path = require('path');
 
 exports.config = {
     host: 'localhost',
+    path: '/wd/hub', // Required to work with wdio v6
     specs: [
         './test/*.js'
     ],
